@@ -16,6 +16,7 @@ if ($admin) {
     $encuestas = $stmt->fetchColumn();
     $appsActivas = db()->query('SELECT COUNT(*) FROM apps WHERE activo = 1')->fetchColumn();
 }
+
 ?>
 <link rel="stylesheet" href="estilos.css">
 <p><a href="cerrarsesion.php" class="button">Cerrar sesión</a></p>
