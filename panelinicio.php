@@ -20,6 +20,7 @@ else {
 }
 ?>
 <link rel="stylesheet" href="estilos.css">
+<p><a href="cerrarsesion.php" class="button">Cerrar sesión</a></p>
 <?php
 if( $admin ) {
     echo "<h1>Resumen general</h1>";
