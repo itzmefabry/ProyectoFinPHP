@@ -34,3 +34,5 @@ create table respuesta(
     foreign key (idApp) references apps(id),
     unique (idEncuesta, idApp)
 );
+
+
