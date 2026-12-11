@@ -56,3 +56,12 @@ else {
     echo "<p>Catálogo actual: ".(int)$appsActivas." aplicaciones activas.</p>";
 }
 ?>
+
+<button onclick="abrir()">☰</button>
+
+<div id="menu" data-rol="<?= usuario()['rol'] ?>">
+  <a href="panelinicio.php">Inicio</a>
+  <a href="cerrarsesion.php">Salir</a>
+</div>
+
+<script src="menu.js"></script>

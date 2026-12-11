@@ -34,3 +34,15 @@ $totalNoProductivas = 0;
 <tr><td><?= (int)$e['edad'] ?> años</td><td><?= horaserror($e['horas']) ?></td></tr>
 <?php endforeach; ?>
 </table>
+
+
+
+
+<button onclick="abrir()">☰</button>
+
+<div id="menu" data-rol="<?= usuario()['rol'] ?>">
+  <a href="panelinicio.php">Inicio</a>
+  <a href="cerrarsesion.php">Salir</a>
+</div>
+
+<script src="menu.js"></script>

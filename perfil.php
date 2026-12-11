@@ -35,3 +35,13 @@
     <p>Confirmar nueva contraseña: <input name="confirmar_cont" type="password" required></p>
     <p><button type="submit">Actualizar contraseña</button> <a href="panelinicio.php">Cancelar</a></p>
 </form>
+
+
+<button onclick="abrir()">☰</button>
+
+<div id="menu" data-rol="<?= usuario()['rol'] ?>">
+  <a href="panelinicio.php">Inicio</a>
+  <a href="cerrarsesion.php">Salir</a>
+</div>
+
+<script src="menu.js"></script>

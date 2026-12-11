@@ -67,3 +67,13 @@ echo "<p><input type='checkbox' name='activo' value='1' ".($activo ? 'checked' :
 echo "<p><button type='submit'>Guardar aplicación</button> <a href='apps.php'>Cancelar</a></p>";
 echo "</form>";
 ?>
+
+
+<button onclick="abrir()">☰</button>
+
+<div id="menu" data-rol="<?= usuario()['rol'] ?>">
+  <a href="panelinicio.php">Inicio</a>
+  <a href="cerrarsesion.php">Salir</a>
+</div>
+
+<script src="menu.js"></script>
